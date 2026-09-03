@@ -4,11 +4,11 @@ Visual forensics tool for identifying and investigating broken URLs on any websi
 
 ## Features
 
-- 🔎 Crawls websites and identifies broken links (404, 410 errors)
-- 🕰️ Integrates with Wayback Machine to show historical snapshots
-- 📊 Extracts anchor text and source context
-- 📥 Exports standalone HTML forensic reports
-- ⚡ Serverless backend for unrestricted crawling
+- Crawls websites and identifies broken links (404, 410 errors)
+- Integrates with Wayback Machine to show historical snapshots
+- Extracts anchor text and source context
+- Exports standalone HTML forensic reports
+- Serverless backend for unrestricted crawling
 
 ## Tech Stack
 
@@ -19,7 +19,7 @@ Visual forensics tool for identifying and investigating broken URLs on any websi
 
 ## Live Demo
 
-[View Live Site](https://your-project.vercel.app)
+[View Live Site](https://dead-link-autopsy.vercel.app/)
 
 ## Local Development
 
